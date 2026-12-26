@@ -82,6 +82,7 @@ const Hero = () => {
               I&apos;m <span className="font-semibold text-ink">Abdul Rahman</span> — a software engineer
               crafting polished Flutter apps, dependable React products, and practical Generative AI
               workflows. I care about the details that make technology feel clear, useful, and human.
+              Portfolio release two deployed through GitHub Actions.
             </motion.p>
 
             <motion.div variants={heroItem} className="mt-8 flex flex-wrap items-center gap-3">
