@@ -28,11 +28,11 @@ Preview URL uses the Pages base path: `http://localhost:4173/portfolio-ci-cd/`
 ## Check limitations
 These smoke tests confirm metadata, required section IDs in React source, local built assets, and the resume PDF. They are not a full accessibility audit, browser suite, or security review.
 
-## Traceability
-Update this section after the first successful Pages deployment:
+![Portfolio pipeline](https://github.com/Abdulrahman50ab/portfolio-ci-cd/actions/workflows/pages.yml/badge.svg)
 
-- First successful run:
-- Commit SHA:
+## Traceability
+- First successful run: https://github.com/Abdulrahman50ab/portfolio-ci-cd/actions/runs/51944310520
+- Commit SHA: `67370e0cc2395d549631a1410d7dfaed3d4a6384`
 - Public Pages URL: https://abdulrahman50ab.github.io/portfolio-ci-cd/
 
 ## AI assistance
