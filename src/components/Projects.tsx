@@ -145,6 +145,17 @@ const projects: Project[] = [
     icon: <Terminal className="h-4 w-4" />,
     githubLink: 'https://github.com/Abdulrahman50ab/Car-rental-System',
   },
+  {
+    id: 'portfolio-cicd-demo',
+    title: 'Portfolio CI/CD Lab — Demo Project',
+    description:
+      'Demo project added through a feature pull request to show that a successful GitHub Actions check can merge and then deploy automatically from main.',
+    metric: 'Lab demo',
+    technologies: ['GitHub Actions', 'GitHub Pages', 'Vite', 'React'],
+    category: 'Web',
+    icon: <Globe className="h-4 w-4" />,
+    githubLink: 'https://github.com/Abdulrahman50ab/portfolio-ci-cd',
+  },
 ];
 
 const categories = ['All', 'Mobile', 'Generative AI', 'Web', 'Systems'] as const;
