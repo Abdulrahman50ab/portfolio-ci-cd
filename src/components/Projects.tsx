@@ -416,7 +416,7 @@ const Projects = () => {
   };
 
   return (
-    <section id="projects-broken" className="border-b border-line bg-canvas py-20 md:py-28">
+    <section id="projects" className="border-b border-line bg-canvas py-20 md:py-28">
       <div className="mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8">
         <Reveal>
           <SectionHeading
