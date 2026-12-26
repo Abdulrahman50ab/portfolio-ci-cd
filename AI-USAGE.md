@@ -21,3 +21,10 @@ The portfolio was already built with React, TypeScript, Vite, and Tailwind CSS, 
 ## Problems corrected
 - Absolute `/Abdul_Rahman-c-v.pdf` and `/projects/*.png` paths would 404 on a project Pages site.
 - The original vanilla smoke test would fail on this React app because `dist/index.html` does not contain the section IDs.
+
+## Later lab steps completed with the same assistance
+- Demonstrated continuous deployment with a visible introduction sentence, then removed that sentence with `git revert` so the assessed portfolio keeps the original introduction.
+- Opened a failing pull request by changing the projects section id, repaired the same pull request, and closed it without merge.
+- Added a clearly labelled demo project through a separate pull request and confirmed the main deployment.
+- Ran the workflow manually on `main` and recorded the run URLs and commit SHAs in README.md.
+- Left the original Vercel portfolio and its Vite base path unchanged. No SSH key was created, and Git identity was not changed.
